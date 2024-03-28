@@ -1,0 +1,1 @@
+`<iframe width="1280" height="720" src="https://www.youtube.com/embed/2UuftnOVm2s" title="【Joeman】可以腳踢感應的冰箱！奢華科技家電開箱！" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`
