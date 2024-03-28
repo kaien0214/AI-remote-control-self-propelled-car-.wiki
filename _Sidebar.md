@@ -1,1 +1,0 @@
-<iframe width="1280" height="720" src="https://www.youtube.com/embed/hztyVsO3T8A" title="#50  LG敲敲門冰箱 AI家電 一年後使用心得 #LG #圓冰 #敲敲門" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
